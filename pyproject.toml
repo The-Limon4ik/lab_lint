@@ -9,13 +9,26 @@ line-length = 88
 target-version = "py310"
 
 [tool.ruff.lint]
-# На старте — минимальный набор правил.
-# Студенты расширяют его по заданию.
-select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "C4", "RET"]
-ignore = []
+# Базовый набор из starter-проекта + 4 новых семейства (шаг 4):
+#   PL  - pylint (магические числа, число аргументов, сложность);
+#   RUF - правила самого ruff (неоднозначные символы, mutable class attrs и т. д.);
+#   N   - pep8-naming (имена функций, классов, переменных);
+#   PT  - pytest-style (оформление тестов, pytest.raises с match).
+select = [
+    "E", "F", "W", "I", "B", "UP", "S", "SIM", "C4", "RET",
+    "PL", "RUF", "N", "PT",
+]
+ignore = [
+    # Проект на русском языке: кириллические строки, docstring и комментарии
+    # содержат буквы, визуально похожие на латинские (а, е, о, р, с, х).
+    # Правила RUF001-003 дают здесь только шум, а не находят реальные ошибки.
+    "RUF001", "RUF002", "RUF003",
+]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/*" = ["S101"]  # assert в тестах — нормально
+# tests/*: assert - основной способ проверки в pytest, поэтому S101
+# (assert в тестах) здесь не является ошибкой.
+"tests/*" = ["S101"]
 
 [tool.mypy]
 python_version = "3.10"
@@ -23,3 +36,22 @@ strict = false
 warn_unused_ignores = true
 warn_redundant_casts = true
 ignore_missing_imports = true
+
+# strict = true нельзя включить для отдельного модуля через overrides
+# (mypy запрещает флаг strict в секциях модулей), поэтому здесь явно перечислены
+# все флаги, которые он включает. Для tests/ режим остаётся мягким.
+[[tool.mypy.overrides]]
+module = ["src", "src.*"]
+disallow_any_generics = true
+disallow_subclassing_any = true
+disallow_untyped_calls = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+disallow_untyped_decorators = true
+no_implicit_optional = true
+warn_return_any = true
+warn_unused_ignores = true
+no_implicit_reexport = true
+strict_equality = true
+extra_checks = true
