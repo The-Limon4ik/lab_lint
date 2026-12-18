@@ -1,0 +1,10 @@
+src/legacy_module.py:17: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:28: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:37: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:44: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:49: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:55: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:64: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:68: error: Function is missing a type annotation  [no-untyped-def]
+src/legacy_module.py:75: error: Function is missing a type annotation  [no-untyped-def]
+Found 9 errors in 1 file (checked 2 source files)

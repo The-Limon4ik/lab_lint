@@ -1,0 +1,785 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/__init__.py"
+                },
+                "region": {
+                  "endColumn": 50,
+                  "endLine": 1,
+                  "startColumn": 50,
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "No newline at end of file"
+          },
+          "ruleId": "W292"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 1,
+                  "endLine": 14,
+                  "startColumn": 1,
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Import block is un-sorted or un-formatted"
+          },
+          "ruleId": "I001"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 11,
+                  "endLine": 7,
+                  "startColumn": 8,
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "`sys` imported but unused"
+          },
+          "ruleId": "F401"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 28,
+                  "endLine": 11,
+                  "startColumn": 20,
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "`typing.Optional` imported but unused"
+          },
+          "ruleId": "F401"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 34,
+                  "endLine": 14,
+                  "startColumn": 18,
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Possible hardcoded password assigned to: \"ADMIN_PASSWORD\""
+          },
+          "ruleId": "S105"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 51,
+                  "endLine": 17,
+                  "startColumn": 49,
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Do not use mutable data structures for argument defaults"
+          },
+          "ruleId": "B006"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 21,
+                  "endLine": 19,
+                  "startColumn": 17,
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Comparison to `None` should be `cond is None`"
+          },
+          "ruleId": "E711"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 18,
+                  "endLine": 25,
+                  "startColumn": 12,
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Unnecessary assignment to `result` before `return` statement"
+          },
+          "ruleId": "RET504"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 20,
+                  "endLine": 32,
+                  "startColumn": 16,
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Unnecessary assignment to `data` before `return` statement"
+          },
+          "ruleId": "RET504"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 11,
+                  "endLine": 33,
+                  "startColumn": 5,
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Do not use bare `except`"
+          },
+          "ruleId": "E722"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 17,
+                  "endLine": 41,
+                  "startColumn": 5,
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Return the condition `password == ADMIN_PASSWORD` directly"
+          },
+          "ruleId": "SIM103"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 23,
+                  "endLine": 46,
+                  "startColumn": 12,
+                  "startLine": 46
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Use of possibly insecure function; consider using `ast.literal_eval`"
+          },
+          "ruleId": "S307"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 25,
+                  "endLine": 50,
+                  "startColumn": 8,
+                  "startLine": 50
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Use `is` and `is not` for type comparisons, or `isinstance()` for isinstance checks"
+          },
+          "ruleId": "E721"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 23,
+                  "endLine": 52,
+                  "startColumn": 12,
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Probable use of insecure hash functions in `hashlib`: `md5`"
+          },
+          "ruleId": "S324"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 19,
+                  "endLine": 57,
+                  "startColumn": 15,
+                  "startLine": 57
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Loop control variable `dirs` not used within loop body"
+          },
+          "ruleId": "B007"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 32,
+                  "endLine": 65,
+                  "startColumn": 12,
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Standard pseudo-random generators are not suitable for cryptographic purposes"
+          },
+          "ruleId": "S311"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 29,
+                  "endLine": 70,
+                  "startColumn": 5,
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Use a single `if` statement instead of nested `if` statements"
+          },
+          "ruleId": "SIM102"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 11,
+                  "endLine": 80,
+                  "startColumn": 5,
+                  "startLine": 80
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Local variable `unused` is assigned to but never used"
+          },
+          "ruleId": "F841"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/src/legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 17,
+                  "endLine": 81,
+                  "startColumn": 17,
+                  "startLine": 81
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "No newline at end of file"
+          },
+          "ruleId": "W292"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/tests/__init__.py"
+                },
+                "region": {
+                  "endColumn": 23,
+                  "endLine": 1,
+                  "startColumn": 23,
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "No newline at end of file"
+          },
+          "ruleId": "W292"
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/Lab%207%20Lint/tests/test_legacy_module.py"
+                },
+                "region": {
+                  "endColumn": 29,
+                  "endLine": 24,
+                  "startColumn": 29,
+                  "startLine": 24
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "No newline at end of file"
+          },
+          "ruleId": "W292"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "informationUri": "https://github.com/astral-sh/ruff",
+          "name": "ruff",
+          "rules": [
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for uses of mutable objects as function argument defaults.\n\n## Why is this bad?\nFunction defaults are evaluated once, when the function is defined.\n\nThe same mutable object is then shared across all calls to the function.\nIf the object is modified, those modifications will persist across calls,\nwhich can lead to unexpected behavior.\n\nInstead, prefer to use immutable data structures, or take `None` as a\ndefault, and initialize a new mutable object inside the function body\nfor each call.\n\nArguments with immutable type annotations will be ignored by this rule.\nTypes outside of the standard library can be marked as immutable with the\n[`lint.flake8-bugbear.extend-immutable-calls`] configuration option.\n\n## Known problems\nMutable argument defaults can be used intentionally to cache computation\nresults. Replacing the default with `None` or an immutable data structure\ndoes not work for such usages. Instead, prefer the `@functools.lru_cache`\ndecorator from the standard library.\n\n## Example\n```python\ndef add_to_list(item, some_list=[]):\n    some_list.append(item)\n    return some_list\n\n\nl1 = add_to_list(0)  # [0]\nl2 = add_to_list(1)  # [0, 1]\n```\n\nUse instead:\n```python\ndef add_to_list(item, some_list=None):\n    if some_list is None:\n        some_list = []\n    some_list.append(item)\n    return some_list\n\n\nl1 = add_to_list(0)  # [0]\nl2 = add_to_list(1)  # [1]\n```\n\n## Options\n- `lint.flake8-bugbear.extend-immutable-calls`\n\n## References\n- [Python documentation: Default Argument Values](https://docs.python.org/3/tutorial/controlflow.html#default-argument-values)\n"
+              },
+              "help": {
+                "text": "Do not use mutable data structures for argument defaults"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/mutable-argument-default",
+              "id": "B006",
+              "properties": {
+                "id": "B006",
+                "kind": "flake8-bugbear",
+                "name": "mutable-argument-default",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Do not use mutable data structures for argument defaults"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for unused variables in loops (e.g., `for` and `while` statements).\n\n## Why is this bad?\nDefining a variable in a loop statement that is never used can confuse\nreaders.\n\nIf the variable is intended to be unused (e.g., to facilitate\ndestructuring of a tuple or other object), prefix it with an underscore\nto indicate the intent. Otherwise, remove the variable entirely.\n\n## Example\n```python\nfor i, j in foo:\n    bar(i)\n```\n\nUse instead:\n```python\nfor i, _j in foo:\n    bar(i)\n```\n\n## References\n- [PEP 8: Naming Conventions](https://peps.python.org/pep-0008/#naming-conventions)\n"
+              },
+              "help": {
+                "text": "Loop control variable `{name}` not used within loop body"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/unused-loop-control-variable",
+              "id": "B007",
+              "properties": {
+                "id": "B007",
+                "kind": "flake8-bugbear",
+                "name": "unused-loop-control-variable",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Loop control variable `{name}` not used within loop body"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for comparisons to `None` which are not using the `is` operator.\n\n## Why is this bad?\nAccording to [PEP 8], \"Comparisons to singletons like None should always be done with\n`is` or `is not`, never the equality operators.\"\n\n## Example\n```python\nif arg != None:\n    pass\nif None == arg:\n    pass\n```\n\nUse instead:\n```python\nif arg is not None:\n    pass\n```\n\n## Fix safety\n\nThis rule's fix is marked as unsafe, as it may alter runtime behavior when\nused with libraries that override the `==`/`__eq__` or `!=`/`__ne__` operators.\nIn these cases, `is`/`is not` may not be equivalent to `==`/`!=`. For more\ninformation, see [this issue].\n\n[PEP 8]: https://peps.python.org/pep-0008/#programming-recommendations\n[this issue]: https://github.com/astral-sh/ruff/issues/4560\n"
+              },
+              "help": {
+                "text": "Comparison to `None` should be `cond is None`"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/none-comparison",
+              "id": "E711",
+              "properties": {
+                "id": "E711",
+                "kind": "pycodestyle",
+                "name": "none-comparison",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Comparison to `None` should be `cond is None`"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for object type comparisons using `==` and other comparison\noperators.\n\n## Why is this bad?\nUnlike a direct type comparison, `isinstance` will also check if an object\nis an instance of a class or a subclass thereof.\n\nIf you want to check for an exact type match, use `is` or `is not`.\n\n## Known problems\nWhen using libraries that override the `==` (`__eq__`) operator (such as NumPy,\nPandas, and SQLAlchemy), this rule may produce false positives, as converting\nfrom `==` to `is` or `is not` will change the behavior of the code.\n\nFor example, the following operations are _not_ equivalent:\n```python\nimport numpy as np\n\nnp.array([True, False]) == False\n# array([False,  True])\n\nnp.array([True, False]) is False\n# False\n```\n\n## Example\n```python\nif type(obj) == type(1):\n    pass\n\nif type(obj) == int:\n    pass\n```\n\nUse instead:\n```python\nif isinstance(obj, int):\n    pass\n```\n"
+              },
+              "help": {
+                "text": "Use `is` and `is not` for type comparisons, or `isinstance()` for isinstance checks"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/type-comparison",
+              "id": "E721",
+              "properties": {
+                "id": "E721",
+                "kind": "pycodestyle",
+                "name": "type-comparison",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Use `is` and `is not` for type comparisons, or `isinstance()` for isinstance checks"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for bare `except` catches in `try`-`except` statements.\n\n## Why is this bad?\nA bare `except` catches `BaseException` which includes\n`KeyboardInterrupt`, `SystemExit`, `Exception`, and others. Catching\n`BaseException` can make it hard to interrupt the program (e.g., with\nCtrl-C) and can disguise other problems.\n\n## Example\n```python\ntry:\n    raise KeyboardInterrupt(\"You probably don't mean to break CTRL-C.\")\nexcept:\n    print(\"But a bare `except` will ignore keyboard interrupts.\")\n```\n\nUse instead:\n```python\ntry:\n    do_something_that_might_break()\nexcept MoreSpecificException as e:\n    handle_error(e)\n```\n\nIf you actually need to catch an unknown error, use `Exception` which will\ncatch regular program errors but not important system exceptions.\n\n```python\ndef run_a_function(some_other_fn):\n    try:\n        some_other_fn()\n    except Exception as e:\n        print(f\"How exceptional! {e}\")\n```\n\n## References\n- [Python documentation: Exception hierarchy](https://docs.python.org/3/library/exceptions.html#exception-hierarchy)\n- [Google Python Style Guide: \"Exceptions\"](https://google.github.io/styleguide/pyguide.html#24-exceptions)\n"
+              },
+              "help": {
+                "text": "Do not use bare `except`"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/bare-except",
+              "id": "E722",
+              "properties": {
+                "id": "E722",
+                "kind": "pycodestyle",
+                "name": "bare-except",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Do not use bare `except`"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for unused imports.\n\n## Why is this bad?\nUnused imports add a performance overhead at runtime, and risk creating\nimport cycles. They also increase the cognitive load of reading the code.\n\nIf an import statement is used to check for the availability or existence\nof a module, consider using `importlib.util.find_spec` instead.\n\nIf an import statement is used to re-export a symbol as part of a module's\npublic interface, consider using a \"redundant\" import alias, which\ninstructs Ruff (and other tools) to respect the re-export, and avoid\nmarking it as unused, as in:\n\n```python\nfrom module import member as member\n```\n\nAlternatively, you can use `__all__` to declare a symbol as part of the module's\ninterface, as in:\n\n```python\n# __init__.py\nimport some_module\n\n__all__ = [\"some_module\"]\n```\n\n## Fix safety\n\nFixes to remove unused imports are safe, except in `__init__.py` files.\n\nApplying fixes to `__init__.py` files is currently in preview. The fix offered depends on the\ntype of the unused import. Ruff will suggest a safe fix to export first-party imports with\neither a redundant alias or, if already present in the file, an `__all__` entry. If multiple\n`__all__` declarations are present, Ruff will not offer a fix. Ruff will suggest an unsafe fix\nto remove third-party and standard library imports -- the fix is unsafe because the module's\ninterface changes.\n\n## Example\n\n```python\nimport numpy as np  # unused import\n\n\ndef area(radius):\n    return 3.14 * radius**2\n```\n\nUse instead:\n\n```python\ndef area(radius):\n    return 3.14 * radius**2\n```\n\nTo check the availability of a module, use `importlib.util.find_spec`:\n\n```python\nfrom importlib.util import find_spec\n\nif find_spec(\"numpy\") is not None:\n    print(\"numpy is installed\")\nelse:\n    print(\"numpy is not installed\")\n```\n\n## Options\n- `lint.ignore-init-module-imports`\n\n## References\n- [Python documentation: `import`](https://docs.python.org/3/reference/simple_stmts.html#the-import-statement)\n- [Python documentation: `importlib.util.find_spec`](https://docs.python.org/3/library/importlib.html#importlib.util.find_spec)\n- [Typing documentation: interface conventions](https://typing.readthedocs.io/en/latest/source/libraries.html#library-interface-public-and-private-symbols)\n"
+              },
+              "help": {
+                "text": "`{name}` imported but unused; consider using `importlib.util.find_spec` to test for availability"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/unused-import",
+              "id": "F401",
+              "properties": {
+                "id": "F401",
+                "kind": "Pyflakes",
+                "name": "unused-import",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "`{name}` imported but unused; consider using `importlib.util.find_spec` to test for availability"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for the presence of unused variables in function scopes.\n\n## Why is this bad?\nA variable that is defined but not used is likely a mistake, and should\nbe removed to avoid confusion.\n\nIf a variable is intentionally defined-but-not-used, it should be\nprefixed with an underscore, or some other value that adheres to the\n[`lint.dummy-variable-rgx`] pattern.\n\nUnder [preview mode](https://docs.astral.sh/ruff/preview), this rule also\ntriggers on unused unpacked assignments (for example, `x, y = foo()`).\n\n## Example\n```python\ndef foo():\n    x = 1\n    y = 2\n    return x\n```\n\nUse instead:\n```python\ndef foo():\n    x = 1\n    return x\n```\n\n## Options\n- `lint.dummy-variable-rgx`\n"
+              },
+              "help": {
+                "text": "Local variable `{name}` is assigned to but never used"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/unused-variable",
+              "id": "F841",
+              "properties": {
+                "id": "F841",
+                "kind": "Pyflakes",
+                "name": "unused-variable",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Local variable `{name}` is assigned to but never used"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nDe-duplicates, groups, and sorts imports based on the provided `isort` settings.\n\n## Why is this bad?\nConsistency is good. Use a common convention for imports to make your code\nmore readable and idiomatic.\n\n## Example\n```python\nimport pandas\nimport numpy as np\n```\n\nUse instead:\n```python\nimport numpy as np\nimport pandas\n```\n"
+              },
+              "help": {
+                "text": "Import block is un-sorted or un-formatted"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/unsorted-imports",
+              "id": "I001",
+              "properties": {
+                "id": "I001",
+                "kind": "isort",
+                "name": "unsorted-imports",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Import block is un-sorted or un-formatted"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for variable assignments that immediately precede a `return` of the\nassigned variable.\n\n## Why is this bad?\nThe variable assignment is not necessary, as the value can be returned\ndirectly.\n\n## Example\n```python\ndef foo():\n    bar = 1\n    return bar\n```\n\nUse instead:\n```python\ndef foo():\n    return 1\n```\n"
+              },
+              "help": {
+                "text": "Unnecessary assignment to `{name}` before `return` statement"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/unnecessary-assign",
+              "id": "RET504",
+              "properties": {
+                "id": "RET504",
+                "kind": "flake8-return",
+                "name": "unnecessary-assign",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Unnecessary assignment to `{name}` before `return` statement"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for potential uses of hardcoded passwords in strings.\n\n## Why is this bad?\nIncluding a hardcoded password in source code is a security risk, as an\nattacker could discover the password and use it to gain unauthorized\naccess.\n\nInstead, store passwords and other secrets in configuration files,\nenvironment variables, or other sources that are excluded from version\ncontrol.\n\n## Example\n```python\nSECRET_KEY = \"hunter2\"\n```\n\nUse instead:\n```python\nimport os\n\nSECRET_KEY = os.environ[\"SECRET_KEY\"]\n```\n\n## References\n- [Common Weakness Enumeration: CWE-259](https://cwe.mitre.org/data/definitions/259.html)\n"
+              },
+              "help": {
+                "text": "Possible hardcoded password assigned to: \"{}\""
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/hardcoded-password-string",
+              "id": "S105",
+              "properties": {
+                "id": "S105",
+                "kind": "flake8-bandit",
+                "name": "hardcoded-password-string",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Possible hardcoded password assigned to: \"{}\""
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for uses of the builtin `eval()` function.\n\n## Why is this bad?\nThe `eval()` function is insecure as it enables arbitrary code execution.\n\nIf you need to evaluate an expression from a string, consider using\n`ast.literal_eval()` instead, which will raise an exception if the\nexpression is not a valid Python literal.\n\n## Example\n```python\nx = eval(input(\"Enter a number: \"))\n```\n\nUse instead:\n```python\nfrom ast import literal_eval\n\nx = literal_eval(input(\"Enter a number: \"))\n```\n\n## References\n- [Python documentation: `eval`](https://docs.python.org/3/library/functions.html#eval)\n- [Python documentation: `literal_eval`](https://docs.python.org/3/library/ast.html#ast.literal_eval)\n- [_Eval really is dangerous_ by Ned Batchelder](https://nedbatchelder.com/blog/201206/eval_really_is_dangerous.html)\n"
+              },
+              "help": {
+                "text": "Use of possibly insecure function; consider using `ast.literal_eval`"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/suspicious-eval-usage",
+              "id": "S307",
+              "properties": {
+                "id": "S307",
+                "kind": "flake8-bandit",
+                "name": "suspicious-eval-usage",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Use of possibly insecure function; consider using `ast.literal_eval`"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for uses of cryptographically weak pseudo-random number generators.\n\n## Why is this bad?\nCryptographically weak pseudo-random number generators are insecure, as they\nare easily predictable. This can allow an attacker to guess the generated\nnumbers and compromise the security of the system.\n\nInstead, use a cryptographically secure pseudo-random number generator\n(such as using the [`secrets` module](https://docs.python.org/3/library/secrets.html))\nwhen generating random numbers for security purposes.\n\n## Example\n```python\nimport random\n\nrandom.randrange(10)\n```\n\nUse instead:\n```python\nimport secrets\n\nsecrets.randbelow(10)\n```\n\n## References\n- [Python documentation: `random` — Generate pseudo-random numbers](https://docs.python.org/3/library/random.html)\n"
+              },
+              "help": {
+                "text": "Standard pseudo-random generators are not suitable for cryptographic purposes"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/suspicious-non-cryptographic-random-usage",
+              "id": "S311",
+              "properties": {
+                "id": "S311",
+                "kind": "flake8-bandit",
+                "name": "suspicious-non-cryptographic-random-usage",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Standard pseudo-random generators are not suitable for cryptographic purposes"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for uses of weak or broken cryptographic hash functions in\n`hashlib` and `crypt` libraries.\n\n## Why is this bad?\nWeak or broken cryptographic hash functions may be susceptible to\ncollision attacks (where two different inputs produce the same hash) or\npre-image attacks (where an attacker can find an input that produces a\ngiven hash). This can lead to security vulnerabilities in applications\nthat rely on these hash functions.\n\nAvoid using weak or broken cryptographic hash functions in security\ncontexts. Instead, use a known secure hash function such as SHA256.\n\n## Example\n```python\nimport hashlib\n\n\ndef certificate_is_valid(certificate: bytes, known_hash: str) -> bool:\n    hash = hashlib.md5(certificate).hexdigest()\n    return hash == known_hash\n```\n\nUse instead:\n```python\nimport hashlib\n\n\ndef certificate_is_valid(certificate: bytes, known_hash: str) -> bool:\n    hash = hashlib.sha256(certificate).hexdigest()\n    return hash == known_hash\n```\n\n## References\n- [Python documentation: `hashlib` — Secure hashes and message digests](https://docs.python.org/3/library/hashlib.html)\n- [Python documentation: `crypt` — Function to check Unix passwords](https://docs.python.org/3/library/crypt.html)\n- [Common Weakness Enumeration: CWE-327](https://cwe.mitre.org/data/definitions/327.html)\n- [Common Weakness Enumeration: CWE-328](https://cwe.mitre.org/data/definitions/328.html)\n- [Common Weakness Enumeration: CWE-916](https://cwe.mitre.org/data/definitions/916.html)\n"
+              },
+              "help": {
+                "text": "Probable use of insecure hash functions in `{library}`: `{string}`"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/hashlib-insecure-hash-function",
+              "id": "S324",
+              "properties": {
+                "id": "S324",
+                "kind": "flake8-bandit",
+                "name": "hashlib-insecure-hash-function",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Probable use of insecure hash functions in `{library}`: `{string}`"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for nested `if` statements that can be collapsed into a single `if`\nstatement.\n\n## Why is this bad?\nNesting `if` statements leads to deeper indentation and makes code harder to\nread. Instead, combine the conditions into a single `if` statement with an\n`and` operator.\n\n## Example\n```python\nif foo:\n    if bar:\n        ...\n```\n\nUse instead:\n```python\nif foo and bar:\n    ...\n```\n\n## References\n- [Python documentation: The `if` statement](https://docs.python.org/3/reference/compound_stmts.html#the-if-statement)\n- [Python documentation: Boolean operations](https://docs.python.org/3/reference/expressions.html#boolean-operations)\n"
+              },
+              "help": {
+                "text": "Use a single `if` statement instead of nested `if` statements"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/collapsible-if",
+              "id": "SIM102",
+              "properties": {
+                "id": "SIM102",
+                "kind": "flake8-simplify",
+                "name": "collapsible-if",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Use a single `if` statement instead of nested `if` statements"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for `if` statements that can be replaced with `bool`.\n\n## Why is this bad?\n`if` statements that return `True` for a truthy condition and `False` for\na falsey condition can be replaced with boolean casts.\n\n## Example\nGiven:\n```python\nif x > 0:\n    return True\nelse:\n    return False\n```\n\nUse instead:\n```python\nreturn x > 0\n```\n\nOr, given:\n```python\nif x > 0:\n    return True\nreturn False\n```\n\nUse instead:\n```python\nreturn x > 0\n```\n\n## References\n- [Python documentation: Truth Value Testing](https://docs.python.org/3/library/stdtypes.html#truth-value-testing)\n"
+              },
+              "help": {
+                "text": "Return the condition `{condition}` directly"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/needless-bool",
+              "id": "SIM103",
+              "properties": {
+                "id": "SIM103",
+                "kind": "flake8-simplify",
+                "name": "needless-bool",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "Return the condition `{condition}` directly"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "## What it does\nChecks for files missing a new line at the end of the file.\n\n## Why is this bad?\nTrailing blank lines in a file are superfluous.\n\nHowever, the last line of the file should end with a newline.\n\n## Example\n```python\nspam(1)\n```\n\nUse instead:\n```python\nspam(1)\\n\n```\n"
+              },
+              "help": {
+                "text": "No newline at end of file"
+              },
+              "helpUri": "https://docs.astral.sh/ruff/rules/missing-newline-at-end-of-file",
+              "id": "W292",
+              "properties": {
+                "id": "W292",
+                "kind": "pycodestyle",
+                "name": "missing-newline-at-end-of-file",
+                "problem.severity": "error"
+              },
+              "shortDescription": {
+                "text": "No newline at end of file"
+              }
+            }
+          ],
+          "version": "0.6.9"
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}
